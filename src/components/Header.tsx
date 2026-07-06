@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 const navLinks = [
   { href: "/", label: "Home" },
   { href: "/gpa-calculator", label: "GPA Calculator" },
+  { href: "/about", label: "About" },
 ];
 
 export function Header() {
